@@ -1,0 +1,379 @@
+/* ============================================
+   ESTILOS GENERALES Y CONFIGURACION BASE
+   ============================================ */
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f9fa;
+}
+
+/* ============================================
+   ESTILOS DEL ENCABEZADO 
+   ============================================ */
+
+header {
+    background-image: url('banner.gif'); 
+    background-size: cover;        
+    background-position: center;   
+    background-repeat: no-repeat;  
+    background-color: #333;          
+    color: white;                    
+    padding: 100px 0px;                 
+    text-align: center;              
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); 
+}
+
+header h1 {
+    margin: 10px 0 5px 0;            
+    font-size: 2.2rem;               
+    font-weight: bold;               
+}
+
+header h2 {
+    margin: 5px 0;                   
+    font-weight: normal;             
+    opacity: 0.9;                    
+    font-size: 1.3rem;               
+}
+
+.security-badge {
+    background-color: #e74c3c;      
+    color: white;                    
+    padding: 5px 10px;               
+    border-radius: 15px;             
+    font-size: 0.8em;
+    margin-left: 10px;
+    display: inline-block;
+}
+
+/* ============================================
+   BARRA DE NAVEGACION
+   ============================================ */
+
+.barra-navegacion {
+    background-color: #2c74b2;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.barra-navegacion a {
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+    padding: 8px 16px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+    font-weight: 500;
+}
+
+.barra-navegacion a:hover {
+    background-color: rgba(255,255,255,0.2);
+    text-decoration: none;
+}
+
+/* ============================================
+   CONTENEDOR PRINCIPAL Y ARTICULOS
+   ============================================ */
+
+.container-custom {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+article {
+    margin: 30px 0;
+    padding: 25px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    border-left: 4px solid #2c74b2;
+}
+
+article h3 {
+    color: #333;
+    border-bottom: 2px solid #2c74b2;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+}
+
+/* ============================================
+   ESTILOS ESPECIALES PARA SECCIONES
+   ============================================ */
+
+#perfil {
+    background-color: #f4f4f4;
+    border: 2px dashed #ccc;
+    text-align: justify;
+    position: relative;
+}
+
+#habilidades:hover {
+    background-color: #e8f4fd;
+    text-shadow: 0px 0px 10px rgba(44, 116, 178, 0.3);
+    cursor: pointer;
+    transform: translateY(-2px);
+    transition: all 0.3s ease;
+}
+
+/* ============================================
+   ESTILOS PARA TABLAS
+   ============================================ */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+table, th, td {
+    border: 1px solid #ddd;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #2c74b2;
+    color: white;
+    font-weight: bold;
+}
+
+tr:hover {
+    background-color: #f5f5f5;
+}
+
+/* ============================================
+   LISTAS Y ENLACES
+   ============================================ */
+
+ul, ol {
+    padding-left: 20px;
+    margin-bottom: 15px;
+}
+
+li {
+    margin: 8px 0;
+    line-height: 1.5;
+}
+
+a {
+    color: #2c74b2;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #1a5490;
+    text-decoration: underline;
+}
+
+/* ============================================
+   ESTILOS PARA FORMULARIOS
+   ============================================ */
+
+.contact-info {
+    background-color: #e8f4fd;
+    border: 2px solid #2c74b2;
+    border-radius: 10px;
+}
+
+.contact-form .form-control {
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 12px;
+    transition: border-color 0.3s ease;
+}
+
+.contact-form .form-control:focus {
+    border-color: #2c74b2;
+    box-shadow: 0 0 0 0.2rem rgba(44, 116, 178, 0.25);
+}
+
+.btn-primary {
+    background-color: #2c74b2;
+    border-color: #2c74b2;
+    padding: 12px 30px;
+    font-weight: 600;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #1a5490;
+    border-color: #1a5490;
+    transform: translateY(-2px);
+}
+
+/* ============================================
+   ESTILOS PARA PROYECTOS
+   ============================================ */
+
+.proyecto-item {
+    border-left: 4px solid #e74c3c;
+    background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+}
+
+.proyecto-item h4 {
+    color: #e74c3c;
+    margin-bottom: 15px;
+}
+
+.tecnologias {
+    margin: 15px 0;
+}
+
+.badge {
+    margin: 2px 5px 2px 0;
+    padding: 5px 10px;
+    font-size: 0.85em;
+}
+
+/* ============================================
+   ENLACES SOCIALES
+   ============================================ */
+
+.social-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.social-link {
+    display: inline-flex;
+    align-items: center;
+    padding: 10px 15px;
+    background-color: #f8f9fa;
+    border-radius: 25px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.social-link:hover {
+    background-color: #2c74b2;
+    color: white;
+    transform: translateY(-3px);
+}
+
+/* ============================================
+   TARJETAS DE DISPONIBILIDAD
+   ============================================ */
+
+.availability-info {
+    background: linear-gradient(135deg, #e8f4fd 0%, #f0f8ff 100%);
+}
+
+.availability-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    height: 100%;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    border: 1px solid #e0e0e0;
+    transition: transform 0.3s ease;
+}
+
+.availability-card:hover {
+    transform: translateY(-5px);
+}
+
+/* ============================================
+   PIE DE PAGINA 
+   ============================================ */
+
+footer {
+    background-color: #333;
+    color: white;
+    padding: 30px 0;
+    text-align: center;
+    margin-top: 50px;
+}
+
+footer p {
+    margin: 5px 0;
+    opacity: 0.9;
+}
+
+/* ============================================
+   DISEÑO RESPONSIVE
+   ============================================ */
+
+@media (max-width: 768px) {
+    .barra-navegacion a {
+        display: block;
+        margin: 5px 0;
+        padding: 10px;
+    }
+    
+    .container-custom {
+        padding: 10px;
+    }
+    
+    article {
+        padding: 15px;
+        margin: 20px 0;
+    }
+    
+    header h1 {
+        font-size: 1.8rem;
+    }
+    
+    header h2 {
+        font-size: 1.1rem;
+    }
+    
+    .security-badge {
+        display: block;
+        margin: 10px auto 0;
+        width: fit-content;
+    }
+    
+    .social-links {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media (max-width: 480px) {
+    table {
+        font-size: 0.9rem;
+    }
+    
+    .badge {
+        font-size: 0.75em;
+        padding: 3px 8px;
+    }
+}
+
+/* ============================================
+   ANIMACIONES Y TRANSICIONES
+   ============================================ */
+
+* {
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+article {
+    animation: fadeInUp 0.6s ease-out;
+}
